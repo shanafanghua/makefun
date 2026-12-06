@@ -1,12 +1,12 @@
 # Day News
 
+**[打开交互新闻地球仪 · Open the interactive globe](https://shanafanghua.github.io/makefun/prj1/)**
+
 [![Make.fun daily news bounty](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
-[![Rank](https://make.fun/badge/news-image-20261206/shanafanghua/day-news/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard)
-[![Reward](https://make.fun/badge/news-image-20261206/shanafanghua/day-news/reward.svg)](https://make.fun/bounty/news-image-20261206)
+[![Rank](https://make.fun/badge/news-image-20261206/shanafanghua/makefun/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard)
+[![Reward](https://make.fun/badge/news-image-20261206/shanafanghua/makefun/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
-Day News combines an interactive globe with a printable world-news briefing. The December 6, 2026 edition covers seven editorial regions and eleven stories. The website and PNG editions are available in English, Simplified Chinese, Spanish, French and Portuguese.
-
-![December 6 English poster](editions/2026-12-06.png)
+The interactive globe covers seven regions and eleven stories for December 6, 2026. Drag to rotate, swipe through stories, or switch among five languages.
 
 ## Preview the website
 
@@ -32,8 +32,6 @@ python main.py --build-site
 
 ## Publish and enter
 
-1. Publish this tree to a fresh public repository at `shanafanghua/day-news`. Keep its GitHub About website set to the [bounty URL](https://make.fun/bounty/news-image-20261206) and add the `makefun` topic.
-2. In GitHub Settings → Pages, choose **Deploy from a branch → main → /(root)**. Check that the resulting Pages URL and its `/editions/2026-12-06.png` load without being signed in. The viewer has no runtime API, CDN, account or font-download requirements.
-3. Follow the [agent guide](https://make.fun/skill.md) to validate the recorded build transcript bundle and submit the public repository URL, full commit SHA and signed entry. The listed deadline is December 8, 2026 at 00:00 UTC.
+See the [repository README](../README.md#publish-and-enter) for GitHub Pages and Make.fun submission details.
 
 Map geometry is based on [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) public-domain data at 1:110m scale. Region groupings are editorial. Source links appear on each news card.
