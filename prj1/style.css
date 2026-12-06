@@ -8,8 +8,7 @@ button:focus-visible,select:focus-visible,a:focus-visible,canvas:focus-visible{o
 .masthead{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--edge);gap:12px}
 .brand{text-decoration:none;font:bold 28px Georgia,serif;white-space:nowrap}.brand span{font-size:21px;color:var(--accent)}
 .mast-actions{display:flex;gap:10px;align-items:center}
-select,.download{padding:9px 12px;border:1px solid var(--edge);border-radius:6px;background:transparent;font-size:13px}
-.download{background:var(--ink);color:white;text-decoration:none;white-space:nowrap}
+select{padding:9px 12px;border:1px solid var(--edge);border-radius:6px;background:transparent;font-size:13px}
 .intro{text-align:center;padding:34px 0 29px}
 .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:750;color:var(--muted)}
 .eyebrow span,.eyebrow i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#b85740;margin:0 6px 2px}
@@ -46,5 +45,5 @@ footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:920px){.briefing{gap:12px;grid-template-columns:minmax(165px,1fr) minmax(260px,1.8fr) minmax(165px,1fr)}.story h2{font-size:17px}.masthead,main{width:calc(100% - 32px)}}
 @media(max-width:700px){.briefing{grid-template-columns:1fr 1fr}.globe-panel{grid-column:1/-1;grid-row:1}#globe{max-width:420px}#leaders{display:none}.intro{padding:25px 0 22px}.cards{justify-content:start}.story{padding:10px}footer{flex-wrap:wrap}}
-@media(max-width:520px){.masthead{height:auto;min-height:72px;flex-wrap:wrap;padding:8px 0}.mast-actions{gap:5px}.download,select{padding:6px}}
+@media(max-width:520px){.masthead{height:auto;min-height:72px;flex-wrap:wrap;padding:8px 0}.mast-actions{gap:5px}select{padding:6px}}
 @media(max-width:380px){.briefing{grid-template-columns:1fr}.brand{font-size:22px}}

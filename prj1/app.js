@@ -11,7 +11,6 @@ const statuses = ['Reported','Follow-up','Partial results','Lead','Scheduled','F
 let languages;
 let lang = 'en';
 const ui = (index) => languages[lang].ui[index];
-const png = (date) => 'editions/' + date + (lang === 'en' || date !== originalDate ? '' : '-' + lang) + '.png';
 let world;
 let editions;
 let edition;
@@ -296,7 +295,6 @@ function loadEdition(date) {
         };
       })
     }))};
-    $('download').href = png(date);
     const dt = new Date(date+'T12:00:00Z');
     const day = new Intl.DateTimeFormat(lang,{timeZone:'UTC',weekday:'long'}).format(dt);
     const label = new Intl.DateTimeFormat(lang,{timeZone:'UTC',day:'2-digit',month:'long',year:'numeric'}).format(dt);
@@ -304,7 +302,6 @@ function loadEdition(date) {
     document.title = 'Day News | ' + ui(2);
     document.querySelector('.intro .eyebrow').replaceChildren(day+' ',el('span',''),' '+label);
     document.querySelector('h1').replaceChildren(ui(0),el('span','',lang === 'zh' ? '。' : '.'));
-    $('download').querySelector('span').textContent = ui(4);
     for (const [id,index] of Object.entries({'intro-copy':1,'globe-label':2,'spin-label':3,'heat-label':5,'heat-low':6,'heat-high':7,'date-note':8,'language-label':13})) $(id).textContent = ui(index);
     editionSelect.setAttribute('aria-label',ui(12));
     $('counter').textContent = edition.regions.reduce((sum,r)=>sum+r.stories.length,0) + ' ' + ui(10) + ' · ' + edition.regions.length + ' ' + ui(11);
@@ -357,5 +354,5 @@ try {
   });
   loadEdition(editionSelect.value);
 } catch {
-  $('status').textContent = 'The interactive globe could not load. Use Download PNG to open the illustrated briefing.';
+  $('status').textContent = 'The interactive globe could not load. The illustrated briefing is shown below.';
 }
