@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Day News is a daily illustrated world briefing. Spin the globe and follow the headlines.">
+  <title>Day News | Global briefing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data/site-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a href="index.html" class="brand"><span aria-hidden="true">◉</span> Day News</a>
+    <div class="mast-actions">
+      <label><span class="sr-only">Edition</span><select id="edition"><option value="2026-12-06">06 Dec 2026</option></select></label>
+      <label><span id="language-label" class="sr-only">Language</span><select id="language"><option value="en">English</option></select></label>
+      <a id="download" class="download" href="editions/2026-12-06.png" download>↓ <span>Download PNG</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Sunday edition <span></span> 06 December 2026</p>
+      <h1>The world today<span>.</span></h1>
+      <p id="intro-copy">Spin the globe and explore the stories shaping the day.</p>
+    </section>
+    <p id="status" role="status"></p>
+    <figure id="edition-preview">
+      <a href="editions/2026-12-06.png">
+        <img src="editions/2026-12-06.png" width="1024" height="1024" alt="Illustrated world news briefing for December 6, 2026">
+      </a>
+    </figure>
+    <section id="briefing" class="briefing" aria-label="World news by region" hidden>
+      <div id="cards-left" class="cards left"></div>
+      <div class="globe-panel">
+        <div class="globe-toolbar"><span class="eyebrow"><i></i><span id="globe-label">Global briefing</span></span><span id="counter"></span></div>
+        <canvas id="globe" tabindex="0" aria-label="World globe. Use left and right arrow keys to rotate. Select a region in the list below."></canvas>
+        <div class="spin-controls"><button id="spin-left" aria-label="Rotate globe west">←</button><span id="spin-label">Drag to rotate</span><button id="spin-right" aria-label="Rotate globe east">→</button></div>
+        <nav id="regions" class="region-list" aria-label="Focus globe on a region"></nav>
+      </div>
+      <div id="cards-right" class="cards right"></div>
+      <canvas id="leaders" aria-hidden="true"></canvas>
+    </section>
+    <footer>
+      <span class="heat-key"><b id="heat-label">Editorial heat</b><span id="heat-low">Lower</span><i></i><span id="heat-high">Higher</span></span>
+      <span id="date-note">Dates use UTC. Forecasts and developing stories are labeled.</span>
+    </footer>
+  </main>
+</body>
+</html>

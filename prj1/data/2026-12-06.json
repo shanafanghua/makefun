@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "regions": [
+    {"id":"na","name":"North America","color":"#487a95","heat":64,"position":[-119,34],"stories":[
+      {"title":"CIA chief sees no winter end to Ukraine war","summary":"John Ratcliffe told a California defense forum that he sees little prospect of Russia ending the war this winter.","source":"Associated Press","url":"https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247","status":"Reported"}
+    ]},
+    {"id":"eu","name":"Europe","color":"#7663a4","heat":89,"position":[-25,38],"stories":[
+      {"title":"Flash floods sweep through the Azores","summary":"Floodwater swept away cars on São Miguel. At least five people were hurt and dozens displaced.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores","status":"Reported"},
+      {"title":"Russian strikes hit Ukrainian infrastructure","summary":"A Sunday report said Russian strikes killed at least eight people as Moscow said it targeted infrastructure.","source":"Reuters / Gulf Times","url":"https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/06/main-20261206-1-1796506874.pdf#page=11","status":"Follow-up","position":[31,50]}
+    ]},
+    {"id":"as","name":"Asia","color":"#b9752b","heat":94,"position":[63,29],"stories":[
+      {"title":"Pakistan mine operator suspends work","summary":"Barrick suspended work at Reko Diq after eight hostages were killed. Pakistan made an allegation against India.","source":"Associated Press","url":"https://apnews.com/article/393310f09bc2832fe97034adbdd437a1","status":"Follow-up"}
+    ]},
+    {"id":"sa","name":"South America","color":"#3d8a70","heat":68,"position":[-69,9],"stories":[
+      {"title":"Machado convoy attacked in Venezuela","summary":"A press union said people hurled stones and sticks at vehicles during the opposition leader’s pilgrimage.","source":"Reuters / Gulf Times","url":"https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/06/main-20261206-1-1796506874.pdf#page=11","status":"Follow-up"}
+    ]},
+    {"id":"af","name":"Africa","color":"#ab792b","heat":82,"position":[-16,13],"stories":[
+      {"title":"Barrow leads early Gambia count","summary":"Partial presidential results put incumbent Adama Barrow ahead of Ousainou Darboe. Counting continued.","source":"Radio Nigeria","url":"https://radionigeria.frcn.gov.ng/news/barrow-leads-early-count-in-gambia-presidential-election","status":"Partial results"}
+    ]},
+    {"id":"me","name":"Middle East","color":"#b64c3f","heat":97,"position":[56,26],"stories":[
+      {"title":"Shipping risks mount in Hormuz","summary":"A U.S. Navy-led monitoring center said 17 tankers had been struck since Nov. 1 and kept the threat level at severe.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships","status":"Lead"},
+      {"title":"Six nations back diplomacy in Doha","summary":"Top diplomats from six countries called for greater efforts to de-escalate tensions, Saudi Arabia’s foreign ministry said.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut","status":"Reported","position":[51,25]},
+      {"title":"Abu Dhabi hosts the F1 season finale","summary":"The FIA scheduled the final Grand Prix of the 2026 Formula 1 season for Sunday at Yas Marina.","source":"FIA","url":"https://api.fia.com/championship/events/fia-formula-one-world-championship/season-2026/abu-dhabi-grand-prix","status":"Scheduled","position":[54,24]}
+    ]},
+    {"id":"oc","name":"Oceania","color":"#487d80","heat":60,"position":[150,-32],"stories":[
+      {"title":"Australia faces widespread heatwave conditions","summary":"The weather bureau expected heatwave conditions in parts of five states and territories on Sunday.","source":"SBS News","url":"https://www.sbs.com.au/news/podcast-episode/australian-killed-in-pakistan-mine-hostage-crisis-morning-news-bulletin-6-december-2026/vwzn9hbdw","status":"Forecast"},
+      {"title":"Search follows suspected shark attack","summary":"Emergency responders were called to Handkerchief Beach after a surfer failed to resurface on Sunday.","source":"Canberra Daily","url":"https://canberradaily.com.au/human-remains-found-following-shark-attack-at-narooma/","status":"Reported","position":[150,-36]}
+    ]}
+  ]
+}
